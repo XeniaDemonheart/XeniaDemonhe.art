@@ -1,4 +1,6 @@
-+++ title = "Reviews" +++
++++
+title = "Reviews"
++++
 <p style="text-align: center;"><small>Media is ranked on a 4 star scale</small></p>
 
 ## <p style="text-align: center;"><span style="color: #fab387;">Animated Shows</span></p>
