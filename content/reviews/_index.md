@@ -7,12 +7,16 @@ title = "Reviews"
 
 ## Hazbin Hotel
 Season 1 - 2/4 ★★✫✫
+
 Season 2 - 3/4 ★★★✫
 
 ## Jojo's Bizarre Adventure
 P1 - 3/4 ★★★✫
+
 P2 - 2/4 ★★✫✫
+
 P3 - 1/4 ★✫✫✫
+
 P4 - 4/4 ★★★★
 
 ## Puella Magi Madoka Magica
