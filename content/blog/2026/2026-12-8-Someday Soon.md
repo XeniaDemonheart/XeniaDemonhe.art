@@ -7,6 +7,7 @@ tags = ["Trans", "Politics", "Life"]
 go_to_top = true 
 in_search_index = true
 +++
+
 <span style="color: #a6e3a1;">Once</span> upon a time it was probably insulted to trans women we're not women because we don't have breasts nor vagina.
 
 Then estrogen was able to be made from scratch, adapted eventually for transfems and experimented with. Then vaginoplasty was invented.
